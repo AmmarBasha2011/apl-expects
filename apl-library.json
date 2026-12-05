@@ -1,0 +1,20 @@
+{
+  "name": "expects",
+  "package": "expects",
+  "version": "1.0.0",
+  "title": "مكتبة expects — مكتبة expects للغة APL للغة APL",
+  "description": "مكتبة expects للغة APL. كلمات عربية للغة APL تلف حزمة expects.",
+  "entry": "expects_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "expects"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "expects"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-expects"
+}
